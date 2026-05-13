@@ -1,0 +1,11 @@
+ADDRS=4
+ADDR=
+COUNT=0
+ADDR=user-7wu83c@tmp.local
+COUNT=2
+MSG=user-ouvu9j@tmp.local|user-7wu83c@tmp.local|Даркнет|Привет мой друг, ты заказывал солнцепек?\n|1778678122
+MSG=user-7wu83c@tmp.local|user-7wu83c@tmp.local|ппппппп|ппппппппппп|1778678157
+ADDR=user-ouvu9j@tmp.local
+COUNT=0
+ADDR=user-xrhzmb@tmp.local
+COUNT=0
